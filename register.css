@@ -1,0 +1,154 @@
+
+/* Main Page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF5F5;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #E8A4C2;
+    color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #8E4565;
+}
+
+/* Registration Card */
+.register-container {
+    width: 430px;
+    max-width: calc(100% - 60px);
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(200, 100, 140, 0.15);
+}
+
+.register-container h1 {
+    text-align: center;
+    color: #C45D88;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #805568;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+form label {
+    display: block;
+    color: #8E4770;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+/* Input and Select */
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E8A4C2;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+    background-color: #FFFAFC;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #C45D88;
+    box-shadow: 0 0 5px rgba(196, 93, 136, 0.2);
+}
+
+/* Create Account Button */
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background-color: #D979A5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #C45D88;
+}
+
+/* Login Link */
+.login-link {
+    text-align: center;
+    color: #805568;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #C45D88;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #E8A4C2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .register-container {
+        padding: 22px;
+    }
+}
